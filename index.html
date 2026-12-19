@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rain Weather</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <form id="search" class="search">
+    <input id="city" type="text" placeholder="Search city (e.g. Coimbatore)" autocomplete="off" required>
+    <button type="submit">Search</button>
+  </form>
+  <button id="locate" class="locate" type="button">Use my location</button>
+
+  <p id="status" class="status" role="status">Search a city to see the weather.</p>
+
+  <section id="current" class="current" hidden>
+    <p id="place" class="place"></p>
+    <p id="temp" class="temp"></p>
+    <p id="desc" class="desc"></p>
+    <dl class="stats">
+      <div><dt>Feels like</dt><dd id="feels"></dd></div>
+      <div><dt>Humidity</dt><dd id="humidity"></dd></div>
+      <div><dt>Wind</dt><dd id="wind"></dd></div>
+      <div><dt>Rain chance today</dt><dd id="rain"></dd></div>
+    </dl>
+  </section>
+
+  <section id="forecast" class="forecast" hidden aria-label="5 day forecast"></section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
