@@ -33,5 +33,3 @@
   OpenWeatherMap API
   https://anm12222cs010.github.io/Weather-Application/
 
-# Developer
-Gobinath V
